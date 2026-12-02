@@ -21,7 +21,7 @@
 </div>
 
 ## 🎯 About Me
-- 📱 **Software Engineer** - Maveric Systems Limits | Performance testing and Engineer
+- 📱 **Sr.Software Engineer**
 
 ## 📈 GitHub Stats
 
